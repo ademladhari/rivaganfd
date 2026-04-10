@@ -10,7 +10,6 @@
 
 [![Travis CI Shield](https://travis-ci.org/DAI-Lab/RivaGAN.svg?branch=master)](https://travis-ci.org/DAI-Lab/RivaGAN)
 
-
 # RivaGAN
 
 Robust Video Watermarking with Attention
@@ -160,7 +159,6 @@ Outputs are written under `smoke_runs/`:
 - `watermarked_sample.png`
 - `smoke_report.json` (payload, decoded bits, and final metrics)
 
-
 # Citing RivaGAN
 
 If you use RivaGAN for your research, please consider citing the following work:
@@ -182,5 +180,4 @@ Invisible Video Watermarking with Attention. MIT EECS, September 2019. ([PDF](ht
 # What's next?
 
 For more details about **RivaGAN** and all its possibilities
-and features, please check the [documentation site](
-https://DAI-Lab.github.io/RivaGAN/).
+and features, please check the [documentation site](https://DAI-Lab.github.io/RivaGAN/).
